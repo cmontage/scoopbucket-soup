@@ -1,5 +1,5 @@
 {
-    "version": "8.15.0.11311",
+    "version": "8.17.1.11402",
     "description": "哔哩哔哩直播姬",
     "homepage": "https://link.bilibili.com/p/eden/download#/web",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://dl.hdslb.com/bili/bililive/win/Livehime-Win-beta-8.15.0.11311-x64.exe",
-            "hash": "md5:514fd76d7dd2ccd1656362a0c1c6685a"
+            "url": "https://dl.hdslb.com/bili/bililive/win/Livehime-Win-beta-8.17.1.11402-x64.exe",
+            "hash": "md5:49c0b0d14b8316113925d85b41043bd6"
         }
     },
     "depends": "innounp",
