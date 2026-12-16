@@ -1,5 +1,5 @@
 {
-    "version": "8.10.10",
+    "version": "8.11.12",
     "homepage": "https://feishu.cn/",
     "description": "新一代知识管理平台",
     "license": {
@@ -8,12 +8,12 @@
     },
     "architecture": {
         "32bit": {
-            "url": "https://sf3-cn.feishucdn.com/obj/ee-appcenter/721eb8c5/Feishu-win32_ia32-8.10.10-signed.exe#/dl.7z",
-            "hash": "md5:48c24027d02e942d9984f549f542a924"
+            "url": "https://sf3-cn.feishucdn.com/obj/ee-appcenter/df17107c/Feishu-win32_ia32-8.11.12-signed.exe#/dl.7z",
+            "hash": "md5:8a670f939c034aae21aa6ff837f50df2"
         },
         "64bit": {
-            "url": "https://sf3-cn.feishucdn.com/obj/ee-appcenter/721eb8c5/Feishu-win32_ia32-8.10.10-signed.exe#/dl.7z",
-            "hash": "md5:48c24027d02e942d9984f549f542a924"
+            "url": "https://sf3-cn.feishucdn.com/obj/ee-appcenter/df17107c/Feishu-win32_ia32-8.11.12-signed.exe#/dl.7z",
+            "hash": "md5:8a670f939c034aae21aa6ff837f50df2"
         }
     },
     "extract_to": "app",
