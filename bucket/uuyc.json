@@ -1,13 +1,13 @@
 {
-    "version": "4.52.0.7792",
+    "version": "4.51.1.7265",
     "description": "网易UU远程，提供低延迟远程连接与云游戏体验。",
     "homepage": "https://uuyc.163.com/",
     "license": {
         "identifier": "Proprietary",
         "url": "https://uuyc.163.com/"
     },
-    "url": "https://a56.gdl.netease.com/UURemote_Setup_4.52.0.7792_1218121949_gwqd.exe?key1=5e71eb29d88e5a34d692e44215ac520b&key2=6b2619fa&n=uuyc_4.52.0.exe",
-    "hash": "52ca915cb25844447488de2e47f8e403ad967aec059b41a56e038ffc5befb3b8",
+    "url": "https://a56.gdl.netease.com/UURemote_Setup_4.51.1.7265_1211141020_gwqd.exe?key1=577edc77728aed36c7d4486606549047&key2=6b276393&n=uuyc_4.51.1.exe",
+    "hash": "f4c4cfce83cfd4c4c488a131d11d9024dbb90415647ea525f633d326286c8453",
     "installer": {
         "script": [
             ". \"$bucketsdir\\$bucket\\bin\\utils.ps1\"",
